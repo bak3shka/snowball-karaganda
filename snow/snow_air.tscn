@@ -1,0 +1,64 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://snow/snow_air.gd" id="1"]
+
+[sub_resource type="Gradient" id="dot_grad"]
+offsets = PackedFloat32Array(0, 0.4, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.8, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="dot_tex"]
+gradient = SubResource("dot_grad")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+width = 32
+height = 32
+
+[sub_resource type="Gradient" id="life_grad"]
+offsets = PackedFloat32Array(0, 0.1, 0.8, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="StandardMaterial3D" id="flake_mat"]
+shading_mode = 0
+vertex_color_use_as_albedo = true
+transparency = 1
+albedo_texture = SubResource("dot_tex")
+billboard_mode = 1
+billboard_keep_scale = true
+
+[sub_resource type="QuadMesh" id="flake"]
+material = SubResource("flake_mat")
+size = Vector2(0.2, 0.2)
+
+[sub_resource type="StandardMaterial3D" id="streak_mat"]
+shading_mode = 0
+vertex_color_use_as_albedo = true
+transparency = 1
+albedo_texture = SubResource("dot_tex")
+cull_mode = 2
+
+[node name="SnowAir" type="Node3D"]
+script = ExtResource("1")
+streak_material = SubResource("streak_mat")
+
+[node name="Calm" type="CPUParticles3D" parent="."]
+cast_shadow = 0
+mesh = SubResource("flake")
+visibility_aabb = AABB(-6, -1, -6, 12, 7, 12)
+local_coords = true
+emitting = false
+amount = 110
+lifetime = 7.0
+lifetime_randomness = 0.1
+emission_shape = 4
+gravity = Vector3(0, 0, 0)
+direction = Vector3(0, -1, 0)
+spread = 25.0
+initial_velocity_min = 0.45
+initial_velocity_max = 0.65
+orbit_velocity_min = 0.03
+orbit_velocity_max = 0.09
+scale_amount_min = 0.7
+scale_amount_max = 1.2
+color = Color(1, 1, 1, 0.9)
+color_ramp = SubResource("life_grad")

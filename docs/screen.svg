@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1280" height="720" fill="#1b2340"/>
+  <rect y="600" width="1280" height="120" fill="#6b4630"/>
+
+  <!-- подставка и шар -->
+  <path d="M420 590 H860 L900 680 H380 Z" fill="#8c2f2f"/>
+  <circle cx="640" cy="350" r="275" fill="#35507d" stroke="#cfe8ff" stroke-width="6"/>
+  <path d="M405 480 Q500 400 590 470 T760 455 Q820 430 878 478 Q800 620 640 620 Q480 620 405 480 Z" fill="#eef5ff"/>
+
+  <!-- ёлка -->
+  <path d="M780 250 L830 340 H805 L850 420 H820 L865 465 H700 L745 420 H715 L755 340 H730 Z" fill="#1f6b45"/>
+  <circle cx="780" cy="245" r="9" fill="none" stroke="#ffd45c" stroke-width="4" stroke-dasharray="4 3"/>
+
+  <!-- Мышиный король и засыпанная мышь -->
+  <path d="M440 520 q-26 4 -30 -16" fill="none" stroke="#c99aa5" stroke-width="4"/>
+  <ellipse cx="462" cy="512" rx="28" ry="20" fill="#6d6f80"/>
+  <circle cx="490" cy="494" r="16" fill="#7d8092"/>
+  <circle cx="480" cy="480" r="8" fill="#c99aa5"/>
+  <circle cx="496" cy="492" r="3" fill="#111"/>
+  <path d="M484 478 l2 -20 7 10 6 -12 5 12 8 -8 -3 20 z" fill="#ffd45c"/>
+  <path d="M545 522 Q582 478 620 522 Z" fill="#ffffff"/>
+  <circle cx="574" cy="499" r="7" fill="#7d8092"/><circle cx="592" cy="499" r="7" fill="#7d8092"/>
+
+  <!-- Щелкунчик со звездой -->
+  <g transform="translate(150 18)">
+  <rect x="475" y="455" width="10" height="20" fill="#f4f4f4"/><rect x="489" y="455" width="10" height="20" fill="#f4f4f4"/>
+  <rect x="470" y="420" width="34" height="38" rx="4" fill="#c93636"/>
+  <path d="M487 422 V456" stroke="#ffd45c" stroke-width="4"/>
+  <rect x="473" y="392" width="28" height="28" rx="4" fill="#f2c7a0"/>
+  <rect x="478" y="408" width="18" height="10" fill="#ffffff"/>
+  <rect x="471" y="366" width="32" height="28" rx="3" fill="#1d1d2b"/>
+  <path d="M470 438 h-12 m-6 -7 v14" stroke="#ffd45c" stroke-width="4"/>
+  </g>
+  <path transform="translate(150 18)" d="M520 400 l6 13 14 1 -11 9 4 14 -13 -8 -13 8 4 -14 -11 -9 14 -1z" fill="#ffd45c"/>
+
+  <!-- интерфейс -->
+  <g fill="#ffffff" font-size="22">
+    <text x="30" y="44">Король засыпан: 1 / 3</text>
+    <text x="30" y="86">Ледок: ● ● ○</text>
+    <text x="1110" y="44">Уровень 3</text>
+    <text x="1110" y="80">R - заново</text>
+    <text x="640" y="48" text-anchor="middle" font-size="26">Засыпь мышей снегом!</text>
+  </g>
+
+  <!-- окно камеры -->
+  <rect x="1000" y="520" width="250" height="170" rx="12" fill="#0d1226" stroke="#7fe0b0" stroke-width="3"/>
+  <g stroke="#7fe0b0" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M1055 640 V595 M1055 640 L1038 605 M1055 640 L1072 605 M1055 640 L1085 625"/>
+    <path d="M1195 640 V595 M1195 640 L1212 605 M1195 640 L1178 605 M1195 640 L1165 625"/>
+    <path d="M1055 640 L1195 640" stroke-dasharray="6 8" stroke-width="3"/>
+  </g>
+  <text x="1125" y="675" text-anchor="middle" font-size="18" fill="#7fe0b0">камера: две руки</text>
+</svg>

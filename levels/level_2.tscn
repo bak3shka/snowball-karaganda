@@ -1,0 +1,837 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://ui/fonts/NotoSans-Regular.ttf" id="localization_font"]
+[sub_resource type="StandardMaterial3D" id="snow_1"]
+albedo_color = Color(0.88235, 0.94902, 0.98039, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="stone_2"]
+albedo_color = Color(0.51373, 0.59216, 0.64314, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="pale_stone_3"]
+albedo_color = Color(0.83137, 0.8, 0.75294, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="night_wood_4"]
+albedo_color = Color(0.20784, 0.27451, 0.32549, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="wood_5"]
+albedo_color = Color(0.47843, 0.31373, 0.2549, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="brass_6"]
+albedo_color = Color(0.86275, 0.68235, 0.40392, 1)
+metallic = 0.17
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="light_7"]
+albedo_color = Color(1, 0.80392, 0.47059, 1)
+metallic = 0
+roughness = 0.82
+emission_enabled = true
+emission = Color(1, 0.62353, 0.33725, 1)
+emission_energy_multiplier = 0.35
+
+[sub_resource type="StandardMaterial3D" id="fir_8"]
+albedo_color = Color(0.09412, 0.3451, 0.27843, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="needles_9"]
+albedo_color = Color(0.18039, 0.47451, 0.36863, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="fir_snow_10"]
+albedo_color = Color(0.76863, 0.89804, 0.87059, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="ribbon_11"]
+albedo_color = Color(0.66275, 0.27059, 0.33725, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="blue_ice_12"]
+albedo_color = Color(0.39608, 0.64706, 0.76471, 1)
+metallic = 0
+roughness = 0.42
+
+[sub_resource type="BoxMesh" id="box_13"]
+size = Vector3(1.3, 0.86, 2)
+
+[sub_resource type="CylinderMesh" id="cylinder_14"]
+material = SubResource("wood_5")
+top_radius = 0.1
+bottom_radius = 0.14
+height = 0.76
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="cylinder_15"]
+material = SubResource("fir_8")
+top_radius = 0.0472
+bottom_radius = 0.59
+height = 0.7
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="cylinder_16"]
+material = SubResource("fir_snow_10")
+top_radius = 0.0295
+bottom_radius = 0.3245
+height = 0.4
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="cylinder_17"]
+material = SubResource("needles_9")
+top_radius = 0.036
+bottom_radius = 0.45
+height = 0.7
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="cylinder_18"]
+material = SubResource("fir_snow_10")
+top_radius = 0.0225
+bottom_radius = 0.2475
+height = 0.4
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="cylinder_19"]
+material = SubResource("fir_8")
+top_radius = 0.0248
+bottom_radius = 0.31
+height = 0.7
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="cylinder_20"]
+material = SubResource("fir_snow_10")
+top_radius = 0.0155
+bottom_radius = 0.1705
+height = 0.4
+radial_segments = 10
+rings = 1
+
+[sub_resource type="StandardMaterial3D" id="painted_steel_21"]
+albedo_color = Color(0.29804, 0.57255, 0.61569, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="StandardMaterial3D" id="coral_22"]
+albedo_color = Color(0.72549, 0.32549, 0.4, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="CylinderMesh" id="cylinder_23"]
+material = SubResource("painted_steel_21")
+top_radius = 0.075
+bottom_radius = 0.075
+height = 1.47167
+radial_segments = 8
+rings = 1
+
+[sub_resource type="BoxMesh" id="box_24"]
+size = Vector3(0.27, 0.19, 0.32)
+material = SubResource("stone_2")
+
+[sub_resource type="TorusMesh" id="wheel_25"]
+inner_radius = 0.93
+outer_radius = 1
+rings = 40
+ring_segments = 8
+material = SubResource("painted_steel_21")
+
+[sub_resource type="CylinderMesh" id="cylinder_26"]
+material = SubResource("brass_6")
+top_radius = 0.151
+bottom_radius = 0.151
+height = 0.18
+radial_segments = 12
+rings = 1
+
+[sub_resource type="CylinderMesh" id="cylinder_27"]
+material = SubResource("brass_6")
+top_radius = 0.021
+bottom_radius = 0.021
+height = 1
+radial_segments = 8
+rings = 1
+
+[sub_resource type="BoxMesh" id="box_28"]
+size = Vector3(0.24, 0.17, 0.19)
+material = SubResource("painted_steel_21")
+
+[sub_resource type="BoxMesh" id="box_29"]
+size = Vector3(0.27, 0.052, 0.21)
+material = SubResource("snow_1")
+
+[sub_resource type="BoxMesh" id="box_30"]
+size = Vector3(0.24, 0.17, 0.19)
+material = SubResource("coral_22")
+
+[sub_resource type="CylinderMesh" id="cylinder_31"]
+material = SubResource("brass_6")
+top_radius = 0.021
+bottom_radius = 0.021
+height = 1
+radial_segments = 8
+rings = 1
+
+[sub_resource type="BoxMesh" id="box_32"]
+size = Vector3(0.12, 0.46, 0.12)
+material = SubResource("wood_5")
+
+[sub_resource type="BoxMesh" id="box_33"]
+size = Vector3(0.16, 0.084, 0.16)
+material = SubResource("snow_1")
+
+[sub_resource type="BoxMesh" id="box_34"]
+size = Vector3(0.09, 0.08, 0.025)
+material = SubResource("blue_ice_12")
+
+[sub_resource type="BoxMesh" id="box_35"]
+size = Vector3(0.36, 0.047, 0.13)
+material = SubResource("stone_2")
+
+[sub_resource type="BoxMesh" id="box_36"]
+size = Vector3(0.1, 0.7, 0.1)
+material = SubResource("wood_5")
+
+[sub_resource type="BoxMesh" id="box_37"]
+size = Vector3(0.9, 0.32, 0.1)
+material = SubResource("night_wood_4")
+
+[sub_resource type="BoxMesh" id="bank_gap"]
+size = Vector3(3.50, 0.79, 0.88)
+
+[sub_resource type="BoxMesh" id="shore_marker"]
+size = Vector3(0.15, 0.44, 0.15)
+material = SubResource("brass_6")
+
+[sub_resource type="BoxMesh" id="shore_edge"]
+size = Vector3(0.28, 0.045, 0.12)
+material = SubResource("brass_6")
+
+[node name="CentralPark" type="Node3D"]
+
+[node name="Start" type="Marker3D" parent="."]
+position = Vector3(-3.75, 0, 0)
+
+[node name="Goal" type="Marker3D" parent="."]
+position = Vector3(3.3, 0, 0)
+
+[node name="Routes" type="Node3D" parent="."]
+
+[node name="Fork" type="Marker3D" parent="Routes"]
+position = Vector3(-1.62, 0, 0)
+
+[node name="Bridge" type="Node3D" parent="Routes"]
+
+[node name="Ice" type="Marker3D" parent="Routes/Bridge"]
+position = Vector3(0.38, 0, 0)
+metadata/requires_ice = true
+
+[node name="Shore" type="Node3D" parent="Routes"]
+
+[node name="Approach" type="Marker3D" parent="Routes/Shore"]
+position = Vector3(-0.72, 0, -0.76)
+
+[node name="Ramp" type="Marker3D" parent="Routes/Shore"]
+position = Vector3(-0.72, 0, -1.53)
+metadata/min_height = 0.0
+
+[node name="AboveGap" type="Marker3D" parent="Routes/Shore"]
+position = Vector3(-0.72, 0, -2.24)
+
+[node name="Avenue" type="Marker3D" parent="Routes/Shore"]
+position = Vector3(1.46, 0, -2.18)
+
+[node name="Return" type="Marker3D" parent="Routes/Shore"]
+position = Vector3(2.22, 0, -1.13)
+
+[node name="Crossing" type="MeshInstance3D" parent="." groups=["pit"]]
+position = Vector3(0.38, -0.43, 0)
+mesh = SubResource("box_13")
+visible = false
+
+[node name="BankGap" type="MeshInstance3D" parent="." groups=["pit"]]
+position = Vector3(-0.60, -0.395, -1.53)
+mesh = SubResource("bank_gap")
+visible = false
+
+[node name="ShorePostLeft" type="MeshInstance3D" parent="."]
+position = Vector3(-1.29, 0.42, -1.18)
+mesh = SubResource("shore_marker")
+cast_shadow = 0
+
+[node name="ShorePostRight" type="MeshInstance3D" parent="."]
+position = Vector3(-0.13, 0.42, -1.18)
+mesh = SubResource("shore_marker")
+cast_shadow = 0
+
+[node name="ShoreMarker0" type="MeshInstance3D" parent="."]
+position = Vector3(-1.31, 0.33, -0.49)
+rotation = Vector3(0, 0.68, 0)
+mesh = SubResource("shore_edge")
+cast_shadow = 0
+
+[node name="ShoreMarker1" type="MeshInstance3D" parent="."]
+position = Vector3(-1.02, 0.33, -0.72)
+rotation = Vector3(0, 0.68, 0)
+mesh = SubResource("shore_edge")
+cast_shadow = 0
+
+[node name="ShoreMarker2" type="MeshInstance3D" parent="."]
+position = Vector3(-0.30, 0.33, -2.11)
+mesh = SubResource("shore_edge")
+cast_shadow = 0
+
+[node name="ShoreMarker3" type="MeshInstance3D" parent="."]
+position = Vector3(0.18, 0.33, -2.08)
+mesh = SubResource("shore_edge")
+cast_shadow = 0
+
+[node name="ShoreMarker4" type="MeshInstance3D" parent="."]
+position = Vector3(0.66, 0.33, -2.06)
+mesh = SubResource("shore_edge")
+cast_shadow = 0
+
+[node name="ParkLake" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 0.329, 0)
+rotation = Vector3(1.5708, 0, 0)
+polygon = PackedVector2Array(0.96889, 2.76104, 1.20826, 2.7765, 1.45652, 2.7847, 1.7983, 2.78347, 2.00879, 2.77896, 2.11373, 2.7728, 2.11858, 2.7511, 2.35936, 2.73192, 2.46046, 2.71665, 2.56308, 2.69415, 2.47076, 2.65194, 2.56651, 2.57554, 2.61519, 2.50049, 2.80982, 2.50154, 2.75518, 2.41835, 2.1208, 2.01595, 2.02465, 2.01529, 1.93758, 2.00987, 1.85204, 1.99292, 1.79669, 1.97196, 1.78437, 1.94939, 1.80224, 1.92548, 1.85042, 1.90633, 1.91668, 1.89258, 1.44652, 1.58647, 1.31623, 1.56862, 1.20756, 1.5451, 1.17625, 1.53201, 1.15938, 1.51892, 0.8994, 1.4666, 0.97617, 1.45701, 0.80931, 1.4485, -1.98021, 1.22345, -2.01919, 1.21218, -2.06505, 1.21176, -2.06959, 1.1902, -2.20685, 1.19094, -2.20927, 1.2154, -2.44218, 1.2911, -2.70256, 1.37248, -2.75568, 1.39103, -2.7576, 1.46698, -2.72215, 1.47738, -2.6971, 1.48889, -2.68337, 1.5044, -2.69801, 1.51983, -2.73357, 1.53464, -2.78891, 1.54688, -2.79326, 1.84291, -2.78467, 1.8616, -2.75528, 1.88026, -2.69397, 1.88513, -2.63883, 1.8882, -2.61933, 1.90392, -2.61792, 1.93066, -2.5958, 1.95971, -2.34906, 2.07041, -1.42359, 2.55688, -1.40259, 2.56587, -1.35976, 2.57326, -1.2924, 2.57466, -1.21907, 2.56934, -1.12706, 2.55142, -1.01687, 2.5392)
+depth = 0.055
+material = SubResource("blue_ice_12")
+cast_shadow = 0
+
+[node name="Island" type="CSGPolygon3D" parent="."]
+position = Vector3(0, 0.362, 0)
+rotation = Vector3(1.5708, 0, 0)
+polygon = PackedVector2Array(-1.13463, 2.27943, -1.11524, 2.28822, -1.08232, 2.29648, -1.05303, 2.30506, -1.01636, 2.31083, -0.97394, 2.31513, -0.93142, 2.31933, -0.8891, 2.32129, -0.84567, 2.32329, -0.80951, 2.32448, -0.77447, 2.3249, -0.73831, 2.32469, -0.70326, 2.32297, -0.66832, 2.31923, -0.64014, 2.31366, -0.62943, 2.3053, -0.62438, 2.29694, -0.61559, 2.29039, -0.59428, 2.28182, -0.56903, 2.27251, -0.54459, 2.26172, -0.51601, 2.24867, -0.5052, 2.24125, -0.50005, 2.23358, -0.50641, 2.22473, -0.51964, 2.21612, -0.5252, 2.21062, -0.53298, 2.20488, -0.54197, 2.1989, -0.5554, 2.1934, -0.58095, 2.18291, -0.59378, 2.17832, -0.60994, 2.17422, -0.64327, 2.16806, -0.68387, 2.16316, -0.74023, 2.15746, -0.77669, 2.15424, -0.81184, 2.15343, -0.83668, 2.15134, -0.87405, 2.14717, -0.90395, 2.14528, -0.93395, 2.14468, -0.96445, 2.14531, -0.98647, 2.14853, -1.01424, 2.15235, -1.05242, 2.15683, -1.0906, 2.16285, -1.12595, 2.17027, -1.15675, 2.18098, -1.18069, 2.19176, -1.20129, 2.20558, -1.20998, 2.21591, -1.21301, 2.22749, -1.21008, 2.23834, -1.20766, 2.24261, -1.20059, 2.24643, -1.18998, 2.25017, -1.17806, 2.25844, -1.15746, 2.26883)
+depth = 0.05
+material = SubResource("fir_snow_10")
+cast_shadow = 0
+
+[node name="Fir0" type="Node3D" parent="."]
+position = Vector3(-2.9, 0, -2.4)
+scale = Vector3(0.6, 0.6, 0.6)
+
+[node name="Trunk" type="MeshInstance3D" parent="Fir0"]
+position = Vector3(0, 0.43, 0)
+mesh = SubResource("cylinder_14")
+
+[node name="Branches0" type="MeshInstance3D" parent="Fir0"]
+position = Vector3(0, 0.83, 0)
+mesh = SubResource("cylinder_15")
+
+[node name="Snow0" type="MeshInstance3D" parent="Fir0"]
+position = Vector3(0, 1.03, 0)
+mesh = SubResource("cylinder_16")
+
+[node name="Branches1" type="MeshInstance3D" parent="Fir0"]
+position = Vector3(0, 1.26, 0)
+mesh = SubResource("cylinder_17")
+
+[node name="Snow1" type="MeshInstance3D" parent="Fir0"]
+position = Vector3(0, 1.46, 0)
+mesh = SubResource("cylinder_18")
+
+[node name="Branches2" type="MeshInstance3D" parent="Fir0"]
+position = Vector3(0, 1.67, 0)
+mesh = SubResource("cylinder_19")
+
+[node name="Snow2" type="MeshInstance3D" parent="Fir0"]
+position = Vector3(0, 1.87, 0)
+mesh = SubResource("cylinder_20")
+
+[node name="Fir1" type="Node3D" parent="."]
+position = Vector3(-2.15, 0, -3.55)
+scale = Vector3(0.8, 0.8, 0.8)
+
+[node name="Trunk" type="MeshInstance3D" parent="Fir1"]
+cast_shadow = 0
+position = Vector3(0, 0.43, 0)
+mesh = SubResource("cylinder_14")
+
+[node name="Branches0" type="MeshInstance3D" parent="Fir1"]
+cast_shadow = 0
+position = Vector3(0, 0.83, 0)
+mesh = SubResource("cylinder_15")
+
+[node name="Snow0" type="MeshInstance3D" parent="Fir1"]
+cast_shadow = 0
+position = Vector3(0, 1.03, 0)
+mesh = SubResource("cylinder_16")
+
+[node name="Branches1" type="MeshInstance3D" parent="Fir1"]
+cast_shadow = 0
+position = Vector3(0, 1.26, 0)
+mesh = SubResource("cylinder_17")
+
+[node name="Snow1" type="MeshInstance3D" parent="Fir1"]
+cast_shadow = 0
+position = Vector3(0, 1.46, 0)
+mesh = SubResource("cylinder_18")
+
+[node name="Branches2" type="MeshInstance3D" parent="Fir1"]
+cast_shadow = 0
+position = Vector3(0, 1.67, 0)
+mesh = SubResource("cylinder_19")
+
+[node name="Snow2" type="MeshInstance3D" parent="Fir1"]
+cast_shadow = 0
+position = Vector3(0, 1.87, 0)
+mesh = SubResource("cylinder_20")
+
+[node name="Fir2" type="Node3D" parent="."]
+position = Vector3(1.35, 0, -3.7)
+scale = Vector3(0.53, 0.53, 0.53)
+
+[node name="Trunk" type="MeshInstance3D" parent="Fir2"]
+cast_shadow = 0
+position = Vector3(0, 0.43, 0)
+mesh = SubResource("cylinder_14")
+
+[node name="Branches0" type="MeshInstance3D" parent="Fir2"]
+cast_shadow = 0
+position = Vector3(0, 0.83, 0)
+mesh = SubResource("cylinder_15")
+
+[node name="Snow0" type="MeshInstance3D" parent="Fir2"]
+cast_shadow = 0
+position = Vector3(0, 1.03, 0)
+mesh = SubResource("cylinder_16")
+
+[node name="Branches1" type="MeshInstance3D" parent="Fir2"]
+cast_shadow = 0
+position = Vector3(0, 1.26, 0)
+mesh = SubResource("cylinder_17")
+
+[node name="Snow1" type="MeshInstance3D" parent="Fir2"]
+cast_shadow = 0
+position = Vector3(0, 1.46, 0)
+mesh = SubResource("cylinder_18")
+
+[node name="Branches2" type="MeshInstance3D" parent="Fir2"]
+cast_shadow = 0
+position = Vector3(0, 1.67, 0)
+mesh = SubResource("cylinder_19")
+
+[node name="Snow2" type="MeshInstance3D" parent="Fir2"]
+cast_shadow = 0
+position = Vector3(0, 1.87, 0)
+mesh = SubResource("cylinder_20")
+
+[node name="Fir3" type="Node3D" parent="."]
+position = Vector3(2.18, 0, -2.8)
+scale = Vector3(0.76, 0.76, 0.76)
+
+[node name="Trunk" type="MeshInstance3D" parent="Fir3"]
+cast_shadow = 0
+position = Vector3(0, 0.43, 0)
+mesh = SubResource("cylinder_14")
+
+[node name="Branches0" type="MeshInstance3D" parent="Fir3"]
+cast_shadow = 0
+position = Vector3(0, 0.83, 0)
+mesh = SubResource("cylinder_15")
+
+[node name="Snow0" type="MeshInstance3D" parent="Fir3"]
+cast_shadow = 0
+position = Vector3(0, 1.03, 0)
+mesh = SubResource("cylinder_16")
+
+[node name="Branches1" type="MeshInstance3D" parent="Fir3"]
+cast_shadow = 0
+position = Vector3(0, 1.26, 0)
+mesh = SubResource("cylinder_17")
+
+[node name="Snow1" type="MeshInstance3D" parent="Fir3"]
+cast_shadow = 0
+position = Vector3(0, 1.46, 0)
+mesh = SubResource("cylinder_18")
+
+[node name="Branches2" type="MeshInstance3D" parent="Fir3"]
+cast_shadow = 0
+position = Vector3(0, 1.67, 0)
+mesh = SubResource("cylinder_19")
+
+[node name="Snow2" type="MeshInstance3D" parent="Fir3"]
+cast_shadow = 0
+position = Vector3(0, 1.87, 0)
+mesh = SubResource("cylinder_20")
+
+[node name="Fir4" type="Node3D" parent="."]
+position = Vector3(3.65, 0, -1.45)
+scale = Vector3(0.7, 0.7, 0.7)
+
+[node name="Trunk" type="MeshInstance3D" parent="Fir4"]
+position = Vector3(0, 0.43, 0)
+mesh = SubResource("cylinder_14")
+
+[node name="Branches0" type="MeshInstance3D" parent="Fir4"]
+position = Vector3(0, 0.83, 0)
+mesh = SubResource("cylinder_15")
+
+[node name="Snow0" type="MeshInstance3D" parent="Fir4"]
+position = Vector3(0, 1.03, 0)
+mesh = SubResource("cylinder_16")
+
+[node name="Branches1" type="MeshInstance3D" parent="Fir4"]
+position = Vector3(0, 1.26, 0)
+mesh = SubResource("cylinder_17")
+
+[node name="Snow1" type="MeshInstance3D" parent="Fir4"]
+position = Vector3(0, 1.46, 0)
+mesh = SubResource("cylinder_18")
+
+[node name="Branches2" type="MeshInstance3D" parent="Fir4"]
+position = Vector3(0, 1.67, 0)
+mesh = SubResource("cylinder_19")
+
+[node name="Snow2" type="MeshInstance3D" parent="Fir4"]
+position = Vector3(0, 1.87, 0)
+mesh = SubResource("cylinder_20")
+
+[node name="Fir5" type="Node3D" parent="."]
+position = Vector3(-3.78, 0, 1.36)
+scale = Vector3(0.46, 0.46, 0.46)
+
+[node name="Trunk" type="MeshInstance3D" parent="Fir5"]
+position = Vector3(0, 0.43, 0)
+mesh = SubResource("cylinder_14")
+
+[node name="Branches0" type="MeshInstance3D" parent="Fir5"]
+position = Vector3(0, 0.83, 0)
+mesh = SubResource("cylinder_15")
+
+[node name="Snow0" type="MeshInstance3D" parent="Fir5"]
+position = Vector3(0, 1.03, 0)
+mesh = SubResource("cylinder_16")
+
+[node name="Branches1" type="MeshInstance3D" parent="Fir5"]
+position = Vector3(0, 1.26, 0)
+mesh = SubResource("cylinder_17")
+
+[node name="Snow1" type="MeshInstance3D" parent="Fir5"]
+position = Vector3(0, 1.46, 0)
+mesh = SubResource("cylinder_18")
+
+[node name="Branches2" type="MeshInstance3D" parent="Fir5"]
+position = Vector3(0, 1.67, 0)
+mesh = SubResource("cylinder_19")
+
+[node name="Snow2" type="MeshInstance3D" parent="Fir5"]
+position = Vector3(0, 1.87, 0)
+mesh = SubResource("cylinder_20")
+
+[node name="Fir6" type="Node3D" parent="."]
+position = Vector3(4.15, 0, 1.37)
+scale = Vector3(0.5, 0.5, 0.5)
+
+[node name="Trunk" type="MeshInstance3D" parent="Fir6"]
+position = Vector3(0, 0.43, 0)
+mesh = SubResource("cylinder_14")
+
+[node name="Branches0" type="MeshInstance3D" parent="Fir6"]
+position = Vector3(0, 0.83, 0)
+mesh = SubResource("cylinder_15")
+
+[node name="Snow0" type="MeshInstance3D" parent="Fir6"]
+position = Vector3(0, 1.03, 0)
+mesh = SubResource("cylinder_16")
+
+[node name="Branches1" type="MeshInstance3D" parent="Fir6"]
+position = Vector3(0, 1.26, 0)
+mesh = SubResource("cylinder_17")
+
+[node name="Snow1" type="MeshInstance3D" parent="Fir6"]
+position = Vector3(0, 1.46, 0)
+mesh = SubResource("cylinder_18")
+
+[node name="Branches2" type="MeshInstance3D" parent="Fir6"]
+position = Vector3(0, 1.67, 0)
+mesh = SubResource("cylinder_19")
+
+[node name="Snow2" type="MeshInstance3D" parent="Fir6"]
+position = Vector3(0, 1.87, 0)
+mesh = SubResource("cylinder_20")
+
+[node name="FerrisWheel" type="Node3D" parent="."]
+position = Vector3(-0.5, 0, -2.7)
+rotation = Vector3(0, 0.17, 0)
+
+[node name="LegL" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-0.315, 0.935, 0.13)
+mesh = SubResource("cylinder_23")
+rotation = Vector3(0, 0, -0.44237)
+
+[node name="FootL" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-0.63, 0.26, 0.13)
+mesh = SubResource("box_24")
+
+[node name="LegR" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0.315, 0.935, 0.13)
+mesh = SubResource("cylinder_23")
+rotation = Vector3(0, 0, 0.44237)
+
+[node name="FootR" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0.63, 0.26, 0.13)
+mesh = SubResource("box_24")
+
+[node name="Rim" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0, 1.6, 0)
+rotation = Vector3(1.5708, 0, 0)
+mesh = SubResource("wheel_25")
+
+[node name="Hub" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0, 1.6, 0.045)
+mesh = SubResource("cylinder_26")
+rotation = Vector3(1.5708, 0, 0)
+
+[node name="Spoke0" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0.5, 1.6, 0)
+mesh = SubResource("cylinder_27")
+rotation = Vector3(0, 0, -1.5708)
+
+[node name="Gondola0" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(1, 1.514, 0.09)
+mesh = SubResource("box_28")
+
+[node name="Top0" type="MeshInstance3D" parent="FerrisWheel"]
+position = Vector3(1, 1.615, 0.09)
+mesh = SubResource("box_29")
+cast_shadow = 0
+
+[node name="Spoke1" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0.35355, 1.95355, 0)
+mesh = SubResource("cylinder_27")
+rotation = Vector3(0, 0, -0.7854)
+
+[node name="Gondola1" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0.70711, 2.22111, 0.09)
+mesh = SubResource("box_30")
+
+[node name="Top1" type="MeshInstance3D" parent="FerrisWheel"]
+position = Vector3(0.70711, 2.32211, 0.09)
+mesh = SubResource("box_29")
+cast_shadow = 0
+
+[node name="Spoke2" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0, 2.1, 0)
+mesh = SubResource("cylinder_27")
+rotation = Vector3(0, 0, -0)
+
+[node name="Gondola2" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0, 2.514, 0.09)
+mesh = SubResource("box_28")
+
+[node name="Top2" type="MeshInstance3D" parent="FerrisWheel"]
+position = Vector3(0, 2.615, 0.09)
+mesh = SubResource("box_29")
+cast_shadow = 0
+
+[node name="Spoke3" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-0.35355, 1.95355, 0)
+mesh = SubResource("cylinder_31")
+rotation = Vector3(0, 0, 0.7854)
+
+[node name="Gondola3" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-0.70711, 2.22111, 0.09)
+mesh = SubResource("box_30")
+
+[node name="Top3" type="MeshInstance3D" parent="FerrisWheel"]
+position = Vector3(-0.70711, 2.32211, 0.09)
+mesh = SubResource("box_29")
+cast_shadow = 0
+
+[node name="Spoke4" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-0.5, 1.6, 0)
+mesh = SubResource("cylinder_27")
+rotation = Vector3(0, 0, 1.5708)
+
+[node name="Gondola4" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-1, 1.514, 0.09)
+mesh = SubResource("box_28")
+
+[node name="Top4" type="MeshInstance3D" parent="FerrisWheel"]
+position = Vector3(-1, 1.615, 0.09)
+mesh = SubResource("box_29")
+cast_shadow = 0
+
+[node name="Spoke5" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-0.35355, 1.24645, 0)
+mesh = SubResource("cylinder_27")
+rotation = Vector3(0, 0, 2.35619)
+
+[node name="Gondola5" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-0.70711, 0.80689, 0.09)
+mesh = SubResource("box_30")
+
+[node name="Top5" type="MeshInstance3D" parent="FerrisWheel"]
+position = Vector3(-0.70711, 0.90789, 0.09)
+mesh = SubResource("box_29")
+cast_shadow = 0
+
+[node name="Spoke6" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-0, 1.1, 0)
+mesh = SubResource("cylinder_27")
+rotation = Vector3(0, 0, 3.14159)
+
+[node name="Gondola6" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(-0, 0.514, 0.09)
+mesh = SubResource("box_28")
+
+[node name="Top6" type="MeshInstance3D" parent="FerrisWheel"]
+position = Vector3(-0, 0.615, 0.09)
+mesh = SubResource("box_29")
+cast_shadow = 0
+
+[node name="Spoke7" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0.35355, 1.24645, 0)
+mesh = SubResource("cylinder_27")
+rotation = Vector3(0, 0, -2.35619)
+
+[node name="Gondola7" type="MeshInstance3D" parent="FerrisWheel"]
+cast_shadow = 0
+position = Vector3(0.70711, 0.80689, 0.09)
+mesh = SubResource("box_30")
+
+[node name="Top7" type="MeshInstance3D" parent="FerrisWheel"]
+position = Vector3(0.70711, 0.90789, 0.09)
+mesh = SubResource("box_29")
+cast_shadow = 0
+
+[node name="PierPost00" type="MeshInstance3D" parent="."]
+position = Vector3(-0.53, 0.44, -1.03)
+mesh = SubResource("box_32")
+
+[node name="PierCap00" type="MeshInstance3D" parent="."]
+position = Vector3(-0.53, 0.69, -1.03)
+mesh = SubResource("box_33")
+
+[node name="PierReflector00" type="MeshInstance3D" parent="."]
+position = Vector3(-0.53, 0.57, -0.962)
+mesh = SubResource("box_34")
+
+[node name="PierPost01" type="MeshInstance3D" parent="."]
+position = Vector3(1.32, 0.44, -1.03)
+mesh = SubResource("box_32")
+
+[node name="PierCap01" type="MeshInstance3D" parent="."]
+position = Vector3(1.32, 0.69, -1.03)
+mesh = SubResource("box_33")
+
+[node name="PierReflector01" type="MeshInstance3D" parent="."]
+position = Vector3(1.32, 0.57, -0.962)
+mesh = SubResource("box_34")
+
+[node name="PierPost10" type="MeshInstance3D" parent="."]
+position = Vector3(-0.53, 0.44, 1.07)
+mesh = SubResource("box_32")
+
+[node name="PierCap10" type="MeshInstance3D" parent="."]
+position = Vector3(-0.53, 0.69, 1.07)
+mesh = SubResource("box_33")
+
+[node name="PierReflector10" type="MeshInstance3D" parent="."]
+position = Vector3(-0.53, 0.57, 1.138)
+mesh = SubResource("box_34")
+
+[node name="PierPost11" type="MeshInstance3D" parent="."]
+position = Vector3(1.32, 0.44, 1.07)
+mesh = SubResource("box_32")
+
+[node name="PierCap11" type="MeshInstance3D" parent="."]
+position = Vector3(1.32, 0.69, 1.07)
+mesh = SubResource("box_33")
+
+[node name="PierReflector11" type="MeshInstance3D" parent="."]
+position = Vector3(1.32, 0.57, 1.138)
+mesh = SubResource("box_34")
+
+[node name="PathEdge0" type="MeshInstance3D" parent="."]
+position = Vector3(-2.9, 0.319, -0.61)
+mesh = SubResource("box_35")
+cast_shadow = 0
+
+[node name="PathEdge1" type="MeshInstance3D" parent="."]
+position = Vector3(-2.4, 0.319, -0.61)
+mesh = SubResource("box_35")
+cast_shadow = 0
+
+[node name="PathEdge2" type="MeshInstance3D" parent="."]
+position = Vector3(-1.9, 0.319, -0.61)
+mesh = SubResource("box_35")
+cast_shadow = 0
+
+[node name="PathEdge3" type="MeshInstance3D" parent="."]
+position = Vector3(1.8, 0.319, -0.61)
+mesh = SubResource("box_35")
+cast_shadow = 0
+
+[node name="PathEdge4" type="MeshInstance3D" parent="."]
+position = Vector3(2.3, 0.319, -0.61)
+mesh = SubResource("box_35")
+cast_shadow = 0
+
+[node name="PathEdge5" type="MeshInstance3D" parent="."]
+position = Vector3(2.8, 0.319, -0.61)
+mesh = SubResource("box_35")
+cast_shadow = 0
+
+[node name="ParkSign" type="Node3D" parent="."]
+position = Vector3(3.34, 0, -0.66)
+rotation = Vector3(0, -0.13, 0)
+
+[node name="Post" type="MeshInstance3D" parent="ParkSign"]
+position = Vector3(-0.35, 0.48, 0)
+mesh = SubResource("box_36")
+
+[node name="OtherPost" type="MeshInstance3D" parent="ParkSign"]
+position = Vector3(0.35, 0.48, 0)
+mesh = SubResource("box_36")
+
+[node name="Board" type="MeshInstance3D" parent="ParkSign"]
+position = Vector3(0, 0.76, 0.003)
+mesh = SubResource("box_37")
+
+[node name="Label" type="Label3D" parent="ParkSign"]
+font = ExtResource("localization_font")
+position = Vector3(0, 0.76, 0.064)
+text = "SIGN_PARK"
+font_size = 54
+pixel_size = 0.0029
+outline_size = 0

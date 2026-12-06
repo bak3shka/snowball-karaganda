@@ -1,0 +1,289 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/ui.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/karaganda_route_ru.png" id="2"]
+
+[ext_resource type="Theme" path="res://ui/snowball_theme.tres" id="3"]
+[ext_resource type="FontFile" path="res://ui/fonts/NotoSerif-Bold.ttf" id="4"]
+
+[sub_resource type="StyleBoxFlat" id="result_card"]
+bg_color = Color(0.055, 0.078, 0.114, 0.96)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.62, 0.51, 0.34, 1)
+corner_radius_top_left = 18
+corner_radius_top_right = 18
+corner_radius_bottom_left = 18
+corner_radius_bottom_right = 18
+
+[sub_resource type="StyleBoxFlat" id="hint_card"]
+bg_color = Color(0.038, 0.057, 0.088, 0.82)
+border_width_left = 3
+border_color = Color(0.88, 0.67, 0.35, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_left = 12
+corner_radius_bottom_right = 12
+
+[node name="UI" type="CanvasLayer"]
+script = ExtResource("1")
+
+[node name="ResultShade" type="ColorRect" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.025, 0.034, 0.056, 0.73)
+
+[node name="HintCard" type="Panel" parent="."]
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("hint_card")
+
+[node name="Hint" type="Label" parent="HintCard"]
+theme = ExtResource("3")
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_right = -12.0
+mouse_filter = 2
+max_lines_visible = 2
+autowrap_mode = 3
+text_overrun_behavior = 3
+vertical_alignment = 1
+
+[node name="DistrictTitle" type="Label" parent="."]
+theme = ExtResource("3")
+theme_override_fonts/font = ExtResource("4")
+anchor_right = 1.0
+offset_top = 15.0
+offset_bottom = 47.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.94, 0.84, 0.65, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.13, 0.21, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 29
+horizontal_alignment = 1
+visible = false
+
+[node name="TravelTitle" type="Label" parent="."]
+theme = ExtResource("3")
+theme_override_fonts/font = ExtResource("4")
+anchor_right = 1.0
+offset_left = 24.0
+offset_top = 22.0
+offset_right = -24.0
+offset_bottom = 99.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.96, 0.86, 0.67, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.13, 0.21, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 27
+horizontal_alignment = 1
+autowrap_mode = 3
+visible = false
+
+[node name="Progress" type="Label" parent="."]
+theme = ExtResource("3")
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -280.0
+offset_top = -103.0
+offset_right = -23.0
+offset_bottom = -66.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.96, 0.86, 0.67, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.13, 0.21, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 23
+horizontal_alignment = 2
+visible = false
+
+[node name="Controls" type="Label" parent="."]
+visible = false
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_top = -99.0
+offset_bottom = -66.0
+mouse_filter = 2
+theme = ExtResource("3")
+theme_override_colors/font_outline_color = Color(0.05, 0.07, 0.10, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 16
+text = "CONTROLS"
+
+[node name="Panel" type="Control" parent="."]
+theme = ExtResource("3")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="ResultCard" type="Panel" parent="Panel"]
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("result_card")
+
+[node name="Box" type="VBoxContainer" parent="Panel"]
+custom_minimum_size = Vector2(320, 0)
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Panel/Box"]
+theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 46
+theme_override_constants/line_spacing = 2
+text = "MENU_TITLE"
+autowrap_mode = 3
+
+[node name="MenuCopy" type="Label" parent="Panel/Box"]
+theme_override_colors/font_color = Color(0.9, 0.866, 0.8, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_constants/line_spacing = 3
+text = "MENU_COPY"
+autowrap_mode = 3
+
+[node name="ResultTime" type="Label" parent="Panel/Box"]
+visible = false
+theme_override_colors/font_color = Color(0.96, 0.86, 0.67, 1)
+theme_override_font_sizes/font_size = 23
+horizontal_alignment = 1
+
+[node name="ResultScore" type="Label" parent="Panel/Box"]
+visible = false
+theme_override_colors/font_color = Color(0.96, 0.80, 0.48, 1)
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ResultTip" type="Label" parent="Panel/Box"]
+visible = false
+theme_override_colors/font_color = Color(0.86, 0.91, 0.96, 1)
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Play" type="Button" parent="Panel/Box"]
+theme_type_variation = &"PrimaryButton"
+custom_minimum_size = Vector2(0, 52)
+theme_override_font_sizes/font_size = 26
+text = "PLAY"
+
+[node name="MapButton" type="Button" parent="Panel/Box"]
+theme_override_font_sizes/font_size = 21
+text = "MAP"
+
+[node name="Next" type="Button" parent="Panel/Box"]
+theme_override_font_sizes/font_size = 26
+text = "NEXT"
+
+[node name="Restart" type="Button" parent="Panel/Box"]
+theme_override_font_sizes/font_size = 26
+text = "RESTART"
+
+[node name="Menu" type="Button" parent="Panel/Box"]
+theme_override_font_sizes/font_size = 26
+text = "MENU"
+
+[node name="MapAttribution" type="Label" parent="."]
+theme = ExtResource("3")
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 42.0
+offset_top = -35.0
+offset_bottom = -12.0
+mouse_filter = 2
+modulate = Color(0.78, 0.85, 0.92, 1)
+theme_override_font_sizes/font_size = 12
+text = "OSM_CREDIT"
+
+[node name="MapOverlay" type="ColorRect" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.06667, 0.10588, 0.16863, 1)
+
+[node name="Route" type="TextureRect" parent="MapOverlay"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -55.0
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Back" type="Button" parent="MapOverlay"]
+theme = ExtResource("3")
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -304.0
+offset_top = -56.0
+offset_right = -168.0
+offset_bottom = -17.0
+theme_override_font_sizes/font_size = 24
+text = "BACK"
+
+[node name="SoundButton" type="Button" parent="."]
+theme = ExtResource("3")
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -56.0
+offset_right = -20.0
+offset_bottom = -17.0
+theme_override_font_sizes/font_size = 18
+text = "SOUND_ON"
+
+[node name="ShakeButton" type="Button" parent="."]
+visible = false
+theme = ExtResource("3")
+theme_type_variation = &"PrimaryButton"
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -90.0
+offset_right = 100.0
+offset_bottom = -22.0
+focus_mode = 0
+theme_override_font_sizes/font_size = 26
+text = "SHAKE"
+
+
+[node name="Language" type="OptionButton" parent="."]
+theme = ExtResource("3")
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -166.0
+offset_top = 18.0
+offset_right = -18.0
+offset_bottom = 70.0
+selected = 0
+item_count = 3
+popup/item_0/text = "Русский"
+popup/item_0/id = 0
+popup/item_1/text = "English"
+popup/item_1/id = 1
+popup/item_2/text = "Қазақша"
+popup/item_2/id = 2
+
+[node name="Gestures" type="Button" parent="."]
+visible = false
+theme = ExtResource("3")
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -390.0
+offset_top = 18.0
+offset_right = -176.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 17
+text = "CAMERA_SOON"

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://game/game_session.gd" id="1"]
+
+[sub_resource type="StandardMaterial3D" id="mat"]
+albedo_color = Color(0.18, 0.38, 0.79, 1)
+
+[sub_resource type="CapsuleMesh" id="body"]
+material = SubResource("mat")
+radius = 0.25
+height = 1.0
+
+[node name="GameSession" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Postman" type="Node3D" parent="."]
+
+[node name="StubMesh" type="MeshInstance3D" parent="Postman"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("body")

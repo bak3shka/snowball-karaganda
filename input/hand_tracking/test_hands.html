@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SnowBall — Тест камеры рук</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #0d1524;
+      color: #eef4ff;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .card {
+      width: min(460px, 92vw);
+      padding: 20px;
+      border-radius: 16px;
+      background: #162238;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+    }
+    h1 { margin: 0 0 8px; font-size: 20px; }
+    p { margin: 0 0 14px; color: #b5c6e0; font-size: 14px; line-height: 1.4; }
+    .row { display: flex; gap: 10px; margin-bottom: 16px; }
+    button {
+      flex: 1;
+      padding: 10px 14px;
+      border: 0;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    #startBtn { background: #3b82f6; color: #fff; }
+    #stopBtn { background: #334155; color: #e2e8f0; }
+    .pad {
+      position: relative;
+      height: 180px;
+      border-radius: 12px;
+      background: radial-gradient(circle at center, #1e3150, #10192b);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .dot {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 24px;
+      height: 24px;
+      margin: -12px 0 0 -12px;
+      border-radius: 50%;
+      background: #56e39f;
+      box-shadow: 0 0 16px rgba(86, 227, 159, 0.6);
+    }
+    pre {
+      margin: 0;
+      padding: 12px;
+      border-radius: 10px;
+      background: #0a101d;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Тест управления руками</h1>
+    <p>Наклон: две ладони (или одна). Встряска: быстро потрясти руками. Ледок: щипок большим и указательным пальцами.</p>
+    <div class="row">
+      <button id="startBtn">Включить камеру</button>
+      <button id="stopBtn">Выключить</button>
+    </div>
+    <div class="pad">
+      <div class="dot" id="dot"></div>
+    </div>
+    <pre id="out">status: off</pre>
+  </div>
+
+  <script src="./hand_tracker.js"></script>
+  <script>
+    const out = document.getElementById("out");
+    const dot = document.getElementById("dot");
+    let lastShake = 0;
+    let lastIce = 0;
+    let eventLog = "—";
+
+    document.getElementById("startBtn").onclick = () => window.SnowBallHands.start();
+    document.getElementById("stopBtn").onclick = () => window.SnowBallHands.stop();
+
+    function tick() {
+      const s = JSON.parse(window.SnowBallHands.getStateJson());
+      if (s.shakeSeq !== lastShake) {
+        lastShake = s.shakeSeq;
+        eventLog = `ВСТРЯСКА #${lastShake} (power=${s.shakePower.toFixed(2)})`;
+      }
+      if (s.iceSeq !== lastIce) {
+        lastIce = s.iceSeq;
+        eventLog = `ЛЕДОК #${lastIce} (${(s.iceX * 100).toFixed(0)}%, ${(s.iceY * 100).toFixed(0)}%)`;
+      }
+      dot.style.transform = `translate(${s.tiltX * 90}px, ${s.tiltY * 65}px)`;
+      out.textContent =
+        `status: ${s.status} (hands: ${s.hands})\n` +
+        `tilt:   x=${s.tiltX.toFixed(2)}, y=${s.tiltY.toFixed(2)}\n` +
+        `last:   ${eventLog}`;
+      requestAnimationFrame(tick);
+    }
+    tick();
+  </script>
+</body>
+</html>

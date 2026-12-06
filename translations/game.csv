@@ -1,0 +1,68 @@
+key,ru,en,kk
+DIST_YARD,Карагандинский двор,Karaganda courtyard,Қарағанды ауласы
+DIST_PARK,Центральный парк,Central Park,Орталық саябақ
+DIST_MINE,Шахтёрская слава,Miners' Glory,Кеншілер даңқы
+LEVEL_FMT,Уровень %d,Level %d,%d-деңгей
+HINT_YARD,"Потяни вправо, чтобы засыпать яму.",Drag right to fill the pit.,Шұңқырды толтыру үшін оңға тарт.
+HINT_PARK,"ЛЕДОК · Вправо, затем правый клик\nОБХОД · Потяни вверх","ICE · Drag right, then right-click\nDETOUR · Drag up","МҰЗ · Оңға тарт, оң жақпен бас\nАЙНАЛМА · Жоғары тарт"
+HINT_PARK_TOUCH,"ЛЕДОК · Вправо, затем коснись снега\nОБХОД · Потяни вверх","ICE · Drag right, then tap the snow\nDETOUR · Swipe up","МҰЗ · Оңға тарт, кейін қарды түрт\nАЙНАЛМА · Жоғары тарт"
+HINT_MINE,Направь снег на короля.,Push snow toward the King.,Қарды патшаға қарай жылжыт.
+HINT_DEFAULT,"Наклони шар, чтобы передвинуть снег.",Tilt the globe to move the snow.,Қарды жылжыту үшін шарды еңкейт.
+TIP_YARD,Сдвинь снег из горки прямо в яму.,Push snow from the pile into the pit.,Үйіндідегі қарды шұңқырға жылжыт.
+TIP_PARK,"Голубые метки ведут к переправе, золотые — к обходу.",Blue markers lead to the crossing. Gold marks the detour.,"Көк белгілер өткелді, алтын түстілері айналма жолды көрсетеді."
+TIP_MINE,"Дождись, пока король выпрыгнет, и снова направь к нему снег.","Wait for the King to jump out, then send more snow his way.","Патшаның секіріп шығуын күт те, оған қайта қар бағытта."
+TIP_END,В парке попробуй другой маршрут.,Try the other route through the park.,Саябақтағы басқа жолды байқап көр.
+LOSE_FALL,Щелкунчик упал в яму,The Nutcracker fell into the pit,Жаңғақшаққыш шұңқырға құлады
+LOSE_BURIED,Щелкунчика засыпало снегом,The Nutcracker was buried in snow,Жаңғақшаққышды қар басып қалды
+LOSE_CAUGHT,Мыши поймали Щелкунчика,The mice caught the Nutcracker,Тышқандар Жаңғақшаққышды ұстап алды
+LOSE_OTHER,Не получилось,Try again,Қайта байқап көр
+TIP_FALL,Заполни провал снегом до прихода Щелкунчика.,Fill the gap before the Nutcracker gets there.,Жаңғақшаққыш жеткенше шұңқырды қармен толтыр.
+TIP_BURIED,"Встряхни шар, чтобы освободить Щелкунчика.",Shake the globe to free the Nutcracker.,Жаңғақшаққышды шығару үшін шарды сілкі.
+TIP_CAUGHT,"Наклони шар так, чтобы снег пошёл навстречу мышам.",Tilt the globe to send snow toward the mice.,Қар тышқандарға қарай жылжуы үшін шарды еңкейт.
+MENU_TITLE,Караганда\nв снежном шаре,Karaganda\nin a snow globe,Қарлы шардағы\nҚарағанды
+MENU_COPY,Наклони шар и помоги Щелкунчику донести звезду до ёлки.,Tilt the globe and help the Nutcracker bring the star to the tree.,"Шарды еңкейтіп, Жаңғақшаққышға жұлдызды шыршаға жеткізуге көмектес."
+PLAY,Играть,Play,Ойнау
+MAP,Карта Караганды,Karaganda map,Қарағанды картасы
+NEXT,Дальше,Next,Келесі
+RESTART,Заново,Retry,Қайта бастау
+MENU,В меню,Main menu,Мәзірге
+BACK,Назад,Back,Артқа
+SOUND_ON,Звук вкл,Sound on,Дыбыс қосулы
+SOUND_OFF,Звук выкл,Sound off,Дыбыс өшірулі
+SHAKE,Встряска,Shake,Сілку
+CONTROLS,Тяни мышью — наклон   ·   Пробел — встряска,Drag to tilt   ·   Space to shake,Еңкейту — сүйреу   ·   Сілку — бос орын
+TIME_FMT,Время · %.1f с,Time · %.1f s,Уақыт · %.1f с
+TIP_FMT,Совет · %s,Tip · %s,Кеңес · %s
+SCORE_FMT,%s  ·  Потеря снега %.1f%%\nЛучший результат · %s  %.1f с,%s  ·  Snow lost %.1f%%\nBest · %s  %.1f s,%s  ·  Қар шығыны %.1f%%\nҮздік нәтиже · %s  %.1f с
+KING_FMT,Король %d/3,King %d/3,Патша %d/3
+WIN_STAR,Щелкунчик донёс звезду!,The Nutcracker delivered the star!,Жаңғақшаққыш жұлдызды жеткізді!
+WIN_DIST,Район пройден,District cleared,Ауданнан өттің
+WIN_END,Звезда на ёлке!,The star is on the tree!,Жұлдыз шыршада!
+SIGN_SNOW,Снег,Snow,Қар
+SIGN_MINE,ШАХТА,MINE,КЕНІШ
+SIGN_MONUMENT,ШАХТЁРСКАЯ СЛАВА,MINERS' GLORY,КЕНШІЛЕР ДАҢҚЫ
+SIGN_PARK,ПАРК,PARK,САЯБАҚ
+SIGN_YARD,ДВОР,COURTYARD,АУЛА
+SIGN_CENTRAL,ЦЕНТРАЛЬНЫЙ ПАРК,CENTRAL PARK,ОРТАЛЫҚ САЯБАҚ
+CITY_NAME,КАРАГАНДА,KARAGANDA,ҚАРАҒАНДЫ
+HOLD_KING,Засыпь короля!,Bury the King!,Патшаны қармен көм!
+HOLD_MOUSE,"Ой, мышь! Засыпь её!",A mouse! Bury it in snow!,Тышқан! Оны қармен көм!
+HOLD_ALL,Засыпь всех мышей!,Bury all the mice!,Барлық тышқанды қармен көм!
+MAP_TITLE,Караганда внутри шара,Karaganda inside the globe,Шар ішіндегі Қарағанды
+MAP_SUB,Маршрут Щелкунчика по трём районам,The Nutcracker's route through three districts,Жаңғақшаққышдың үш аудан арқылы өтетін жолы
+MAP_YARD,Двор,Courtyard,Аула
+MAP_LAKE,Парковое озеро,Park lake,Саябақ көлі
+MAP_LEGEND,Пунктир показывает переходы между уровнями,Dashed lines show the route between levels,Үзік сызық деңгейлер арасындағы жолды көрсетеді
+MAP_NORTH,С,N,С
+MAP_CREDIT,© OpenStreetMap contributors · ODbL,© OpenStreetMap contributors · ODbL,© OpenStreetMap contributors · ODbL
+OSM_CREDIT,© OpenStreetMap contributors,© OpenStreetMap contributors,© OpenStreetMap contributors
+FPS_FMT,FPS %d  ·  %d/3,FPS %d  ·  %d/3,FPS %d  ·  %d/3
+CAMERA_ON,Жесты вкл,Gestures on,Ым қосулы
+CAMERA_OFF,Жесты выкл,Gestures off,Ым өшірулі
+CAMERA_WAIT,Подключение…,Connecting…,Қосылуда…
+CAMERA_DENIED,Камера недоступна,Camera unavailable,Камера қолжетімсіз
+CAMERA_ONE,1 рука,1 hand,1 қол
+CAMERA_TWO,2 руки,2 hands,2 қол
+CAMERA_SHOW,Покажите руки,Show your hands,Қолыңызды көрсетіңіз
+CAMERA_LOAD,Загрузка…,Loading…,Жүктелуде…
+CAMERA_SOON,Скоро,Coming soon,Жақында

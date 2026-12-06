@@ -1,0 +1,111 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://ui/fonts/NotoSans-Regular.ttf" id="localization_font"]
+[ext_resource type="Shader" path="res://art/globe_glass.gdshader" id="GlassShader"]
+
+[ext_resource type="Shader" path="res://art/walnut.gdshader" id="WalnutShader"]
+[ext_resource type="FontFile" path="res://ui/fonts/NotoSerif-Bold.ttf" id="LabelFont"]
+
+[sub_resource type="ShaderMaterial" id="glass_1"]
+shader = ExtResource("GlassShader")
+render_priority = 8
+
+[sub_resource type="SphereMesh" id="dome_2"]
+material = SubResource("glass_1")
+radius = 5.075
+height = 4.5
+radial_segments = 64
+rings = 32
+is_hemisphere = true
+
+[sub_resource type="ShaderMaterial" id="walnut_3"]
+shader = ExtResource("WalnutShader")
+
+[sub_resource type="ShaderMaterial" id="redwood_4"]
+shader = ExtResource("WalnutShader")
+shader_parameter/dark_grain = Color(0.123, 0.060, 0.036, 1)
+shader_parameter/light_grain = Color(0.325, 0.174, 0.092, 1)
+
+[sub_resource type="StandardMaterial3D" id="brass_5"]
+albedo_color = Color(0.7098, 0.5451, 0.33333, 1)
+metallic = 0.28
+roughness = 0.42
+
+[sub_resource type="StandardMaterial3D" id="plaque_6"]
+albedo_color = Color(0.16471, 0.21961, 0.28627, 1)
+metallic = 0
+roughness = 0.82
+
+[sub_resource type="BoxMesh" id="box_7"]
+size = Vector3(2.26, 0.37, 0.071)
+material = SubResource("brass_5")
+
+[sub_resource type="BoxMesh" id="box_8"]
+size = Vector3(2.13, 0.28, 0.024)
+material = SubResource("plaque_6")
+
+[node name="GlobeShell" type="Node3D"]
+
+[node name="Glass" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.18, 0)
+mesh = SubResource("dome_2")
+cast_shadow = 0
+
+[node name="UpperBead" type="CSGPolygon3D" parent="."]
+polygon = PackedVector2Array(4.93, -0.285, 4.86, -0.155, 5.05, -0.155, 5.12, -0.285)
+mode = 1
+spin_sides = 80
+smooth_faces = true
+material = SubResource("brass_5")
+cast_shadow = 0
+
+[node name="UpperMolding" type="CSGPolygon3D" parent="."]
+polygon = PackedVector2Array(4.8, -0.465, 4.93, -0.275, 5.12, -0.275, 4.99, -0.465)
+mode = 1
+spin_sides = 80
+smooth_faces = true
+material = SubResource("redwood_4")
+cast_shadow = 0
+
+[node name="Pedestal" type="CSGPolygon3D" parent="."]
+polygon = PackedVector2Array(4.65, -0.735, 4.8, -0.445, 4.99, -0.445, 4.84, -0.735)
+mode = 1
+spin_sides = 80
+smooth_faces = true
+material = SubResource("walnut_3")
+cast_shadow = 0
+
+[node name="LowerBead" type="CSGPolygon3D" parent="."]
+polygon = PackedVector2Array(4.69, -0.779, 4.67, -0.701, 4.86, -0.701, 4.88, -0.779)
+mode = 1
+spin_sides = 80
+smooth_faces = true
+material = SubResource("brass_5")
+cast_shadow = 0
+
+[node name="Foot" type="CSGPolygon3D" parent="."]
+polygon = PackedVector2Array(4.5, -0.892, 4.69, -0.767, 4.88, -0.767, 4.69, -0.892)
+mode = 1
+spin_sides = 80
+smooth_faces = true
+material = SubResource("redwood_4")
+cast_shadow = 0
+
+[node name="NameplateFrame" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.55, 4.986)
+mesh = SubResource("box_7")
+cast_shadow = 0
+
+[node name="Nameplate" type="MeshInstance3D" parent="."]
+position = Vector3(0, -0.55, 5.029)
+mesh = SubResource("box_8")
+cast_shadow = 0
+
+[node name="Title" type="Label3D" parent="."]
+position = Vector3(0, -0.551, 5.048)
+text = "CITY_NAME"
+font = ExtResource("LabelFont")
+font_size = 76
+pixel_size = 0.00255
+outline_size = 0
+modulate = Color(0.96471, 0.84706, 0.59216, 1)

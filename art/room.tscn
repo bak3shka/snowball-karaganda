@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://art/room.gd" id="1"]
+[ext_resource type="Shader" path="res://art/room_background.gdshader" id="2"]
+[ext_resource type="Shader" path="res://art/table_contact.gdshader" id="3"]
+
+[sub_resource type="ShaderMaterial" id="background"]
+shader = ExtResource("2")
+
+[sub_resource type="ShaderMaterial" id="contact"]
+shader = ExtResource("3")
+
+[node name="Room" type="CanvasLayer"]
+layer = -2
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+material = SubResource("background")
+mouse_filter = 2
+
+[node name="ContactShadow" type="ColorRect" parent="."]
+material = SubResource("contact")
+mouse_filter = 2
